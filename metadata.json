@@ -1,0 +1,6 @@
+{
+  "name": "Research Knowledge Graph",
+  "description": "University Research Knowledge Graph surfacing cross-disciplinary connections and semantic research overlaps using Gemini embeddings and force-directed 3D visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
